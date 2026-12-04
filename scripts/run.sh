@@ -82,7 +82,7 @@ if [[ -z "${LLM_API_KEY:-}" && -f "$_KEY_FILE" ]]; then
   fi
   unset _raw
   export LLM_BASE_URL="${LLM_BASE_URL:-https://api.minimaxi.com/v1}"
-  export LLM_MODEL="${LLM_MODEL:-MiniMax-M3}"
+  export LLM_MODEL="${LLM_MODEL:-MiniMax-M4}"
 fi
 unset _KEY_FILE
 

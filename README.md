@@ -44,7 +44,7 @@ Optional proposers:
 ```bash
 STRAND_PROPOSE=swarm ./scripts/run.sh
 
-# MiniMax-M3: run.sh reads ~/code/keys/minimax when LLM_API_KEY is unset
+# MiniMax-M4: run.sh reads ~/code/keys/minimax when LLM_API_KEY is unset
 STRAND_PROPOSE=llm ./scripts/run.sh
 
 export LLM_API_KEY=...
